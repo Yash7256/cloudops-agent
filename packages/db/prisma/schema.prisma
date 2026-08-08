@@ -1,0 +1,19 @@
+// Prisma schema – Phase 0 placeholder only.
+// A single HealthCheck model proves migrations and the generated client work
+// end to end. Real domain models (AnomalyEvent, Investigation, ...) land here
+// in later phases when their requirements are defined.
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+/// Placeholder row written by smoke tests and heartbeat checks.
+model HealthCheck {
+  id        Int      @id @default(autoincrement())
+  createdAt DateTime @default(now())
+}

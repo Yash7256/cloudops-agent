@@ -1,0 +1,12 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@cloudops/db": ["../../packages/db/src/index.ts"],
+      "@cloudops/config": ["../../packages/config/src/index.ts"],
+      "@cloudops/agent-core": ["../../packages/agent-core/src/index.ts"]
+    }
+  },
+  "include": ["src"]
+}
